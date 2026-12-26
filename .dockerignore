@@ -1,0 +1,36 @@
+# Dependencies are installed inside the image (see the deps stage in apps/web/Dockerfile).
+# Copying the host's node_modules would add gigabytes to the build context, and overwrite the image's
+# Linux binaries with the host's (e.g. macOS) ones.
+**/node_modules
+.yarn
+.pnp.*
+
+# Build outputs and caches, rebuilt inside the image.
+**/.next
+**/*.tsbuildinfo
+**/.swc
+apps/docs/build
+apps/docs/.docusaurus
+coverage
+out
+
+# Secrets and local settings. Pass runtime settings through docker-compose.yml instead.
+.env
+.env.*
+*.pem
+
+# Local databases and workspace data.
+*.db
+*.sqlite
+workspace
+workspace-data
+db-data
+
+# Not needed to build the web app.
+.git
+.github
+.claude
+.playwright*
+test
+**/.DS_Store
+**/*.log
