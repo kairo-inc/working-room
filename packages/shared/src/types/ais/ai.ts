@@ -1,5 +1,6 @@
 import { AnthropicMessagesModelId } from "@ai-sdk/anthropic/internal"
 import { GoogleLanguageModel } from "@ai-sdk/google/internal"
+import { OpenAIProvider } from "@ai-sdk/openai"
 import { OpenAIChatModelId } from "@ai-sdk/openai/internal"
 
 import { MimeType } from "../common"
@@ -7,9 +8,12 @@ import { MimeType } from "../common"
 export const AiModelTierList = ["light", "medium", "heavy"] as const
 export type AiModelTier = (typeof AiModelTierList)[number]
 
+// The "pro" models are only available through the Responses API, so they are not part of OpenAIChatModelId.
+type OpenAIResponsesModelId = Parameters<OpenAIProvider["responses"]>[0]
+
 // Ref: https://developers.openai.com/api/docs/pricing
 export type AiModelOpenAI = Extract<
-  OpenAIChatModelId,
+  OpenAIChatModelId | OpenAIResponsesModelId,
   | "o4-mini"
   | "gpt-4.1"
   | "gpt-4.1-mini"

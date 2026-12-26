@@ -30,19 +30,19 @@
     "seed:docs": "dotenv -e .env.docs -- yarn workspace @wr/db migrate:deploy && dotenv -e .env.docs -- yarn workspace @wr/db seed:docs"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.3.3",
-    "@trivago/prettier-plugin-sort-imports": "6.0.2",
-    "@types/node": "24.19.1",
-    "@vitest/coverage-v8": "4.1.11",
-    "dotenv-cli": "11.0.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@trivago/prettier-plugin-sort-imports": "6.1.2",
+    "@types/node": "24.19.5",
+    "@vitest/coverage-v8": "4.1.12",
+    "dotenv-cli": "11.1.0",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.3.8",
-    "memfs": "4.80.0",
-    "prettier": "3.9.9",
+    "eslint-config-next": "16.5.3",
+    "memfs": "4.80.1",
+    "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   },
   "packageManager": "yarn@4.5.3",
   "engines": {
