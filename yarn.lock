@@ -66,15 +66,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ai-sdk/openai@npm:4.0.144":
-  version: 4.0.144
-  resolution: "@ai-sdk/openai@npm:4.0.144"
+"@ai-sdk/openai@npm:4.0.145":
+  version: 4.0.145
+  resolution: "@ai-sdk/openai@npm:4.0.145"
   dependencies:
     "@ai-sdk/provider": "npm:4.0.43"
     "@ai-sdk/provider-utils": "npm:5.0.99"
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
-  checksum: 10c0/3b911a7757d7e31b51d634fba9909377283908c2a383d79abd58920a8e1c52904ee84ad76d3f53f2605b0fea897a92d3b3d5bc1ecfd14f6cb3fa8d55a7ffd279
+  checksum: 10c0/6cdcf26bec8147b3a23733315bd41d0ea2341f1ae592b3e1885e83dd57ca4f6bff0d8024f4dc78a0175bad5e8cb8018e1b1352a88899333a3796703a54d85d08
   languageName: node
   linkType: hard
 
@@ -9746,7 +9746,7 @@ __metadata:
   dependencies:
     "@ai-sdk/anthropic": "npm:4.0.128"
     "@ai-sdk/google": "npm:4.0.149"
-    "@ai-sdk/openai": "npm:4.0.144"
+    "@ai-sdk/openai": "npm:4.0.145"
     "@ai-sdk/openai-compatible": "npm:3.0.112"
     "@aws-sdk/client-s3": "npm:3.1197.0"
     "@modelcontextprotocol/sdk": "npm:1.32.3"
