@@ -36,7 +36,7 @@
     "@wr/shared-node": "workspace:*",
     "ai": "7.1.20",
     "bcryptjs": "3.0.3",
-    "chardet": "2.2.2",
+    "chardet": "2.2.3",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
     "cuid": "3.0.0",

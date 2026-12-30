@@ -9773,7 +9773,7 @@ __metadata:
     "@wr/shared-node": "workspace:*"
     ai: "npm:7.1.20"
     bcryptjs: "npm:3.0.3"
-    chardet: "npm:2.2.2"
+    chardet: "npm:2.2.3"
     class-variance-authority: "npm:0.7.1"
     clsx: "npm:2.1.1"
     cuid: "npm:3.0.0"
@@ -10875,10 +10875,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chardet@npm:2.2.2":
-  version: 2.2.2
-  resolution: "chardet@npm:2.2.2"
-  checksum: 10c0/282cfa87df2000978503f54db57d9f74ce5d0eb6d1484f1c55d6028f516f890719d324dd13225ef0e72636fea7098ed630b0da0eac7a7fb800e3fd3f85d4cbd9
+"chardet@npm:2.2.3":
+  version: 2.2.3
+  resolution: "chardet@npm:2.2.3"
+  checksum: 10c0/e891b26574823db2b009cf288ee343b75853ad26826cfa4ee6736a9ac71318f7c0dcbab7d00bf6e77e3e70f0b71b57eff6db6515510c7aeeaed243db41dff79a
   languageName: node
   linkType: hard
 
