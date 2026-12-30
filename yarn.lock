@@ -17,15 +17,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ai-sdk/anthropic@npm:4.0.128":
-  version: 4.0.128
-  resolution: "@ai-sdk/anthropic@npm:4.0.128"
+"@ai-sdk/anthropic@npm:4.0.129":
+  version: 4.0.129
+  resolution: "@ai-sdk/anthropic@npm:4.0.129"
   dependencies:
     "@ai-sdk/provider": "npm:4.0.43"
     "@ai-sdk/provider-utils": "npm:5.0.99"
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
-  checksum: 10c0/4ca0874cb10d81963ff18e56b22c40c93616acaee3d03781343376843a3ba76a4b9d86b112cdd1c19b65e964b3b3a2398c9ccd0547126457225d80bbade2dca3
+  checksum: 10c0/a8b8bf1611fbe3b3eea9d822f372a337027fa677b5a32d35f3b8566750ee2cffa0ddd6fdb8b0fac69078d42bf529b764aae471d459743b1e889708c651b32444
   languageName: node
   linkType: hard
 
@@ -9744,7 +9744,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@wr/web@workspace:apps/web"
   dependencies:
-    "@ai-sdk/anthropic": "npm:4.0.128"
+    "@ai-sdk/anthropic": "npm:4.0.129"
     "@ai-sdk/google": "npm:4.0.149"
     "@ai-sdk/openai": "npm:4.0.144"
     "@ai-sdk/openai-compatible": "npm:3.0.112"
